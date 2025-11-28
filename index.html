@@ -187,9 +187,10 @@ function handleClick() {
         const f3 = field3.value.trim();
 
         emailjs.send("service_04od49f", "template_t7x04v8", {
-            field1: f1,
-            field2: f2,
-            field3: f3,
+             field1: f1,
+             field2: f2,
+             field3: f3,
+             name: "表單使用者"  // 或其他你想傳的名稱
             to_email: "594ak47666666@gmail.com"
         }).then(() => {
             document.getElementById("successMsg").style.display = "block";
